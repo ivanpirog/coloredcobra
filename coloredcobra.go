@@ -110,6 +110,8 @@ func Init(cfg *Config) {
 			"Aliases:", "\nAliases:\n",
 			"Examples:", "\nExamples:\n",
 			"Available Commands:", "\nAvailable Commands:\n",
+			"Additional Commands:", "\nAdditional Commands:\n",
+			"{{.Title}}", "\n{{.Title}}\n",
 			"Global Flags:", "\nGlobal Flags:\n",
 			"Additional help topics:", "\nAdditional help topics:\n",
 			"Use \"", "\nUse \"",
@@ -133,6 +135,8 @@ func Init(cfg *Config) {
 			"Aliases:", `{{HeadingStyle "Aliases:"}}`,
 			"Examples:", `{{HeadingStyle "Examples:"}}`,
 			"Available Commands:", `{{HeadingStyle "Available Commands:"}}`,
+			"Additional Commands:", `{{HeadingStyle "Additional Commands:"}}`,
+			"{{.Title}}", `{{HeadingStyle .Title}}`,
 			"Global Flags:", `{{HeadingStyle "Global Flags:"}}`,
 			"Additional help topics:", `{{HeadingStyle "Additional help topics:"}}`,
 		).Replace(tpl)

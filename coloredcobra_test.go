@@ -73,6 +73,8 @@ var templateTestHeadings = []templateTest{
 	{`Aliases:`, `{{HeadingStyle "Aliases:"}}`},
 	{`Examples:`, `{{HeadingStyle "Examples:"}}`},
 	{`Available Commands:`, `{{HeadingStyle "Available Commands:"}}`},
+	{`Additional Commands:`, `{{HeadingStyle "Additional Commands:"}}`},
+	{`{{.Title}}`, `{{HeadingStyle .Title}}`},
 	{`Global Flags:`, `{{HeadingStyle "Global Flags:"}}`},
 	{`Additional help topics:`, `{{HeadingStyle "Additional help topics:"}}`},
 	{`Flags:`, `{{HeadingStyle "Flags:"}}`},
